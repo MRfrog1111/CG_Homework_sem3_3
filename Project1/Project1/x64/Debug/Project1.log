@@ -1,2 +1,20 @@
-﻿  main.cpp
+﻿  model.cpp
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         with
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:             t=float
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         and
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:             t=int
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         with
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:             t=float
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         and
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:             t=int
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         ]
   Project1.vcxproj -> C:\Users\User\Documents\CG_Homework_sem3_3\Project1\x64\Debug\Project1.exe
