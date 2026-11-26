@@ -3,15 +3,26 @@
   "WorkspaceRootPath": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\geometry.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|solutionrelative:geometry.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\geometry.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|solutionrelative:geometry.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\__msvc_filebuf.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|solutionrelative:model.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{B9310566-FD24-4C6A-A948-4AAF295AC127}|Project1.vcxproj|solutionrelative:main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Downloads\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,15 +41,52 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "geometry.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\geometry.cpp",
+              "RelativeDocumentMoniker": "geometry.cpp",
+              "ToolTip": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\geometry.cpp",
+              "RelativeToolTip": "geometry.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-26T17:50:42.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "geometry.h",
+              "DocumentMoniker": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\geometry.h",
+              "RelativeDocumentMoniker": "geometry.h",
+              "ToolTip": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\geometry.h",
+              "RelativeToolTip": "geometry.h",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T17:50:21.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "__msvc_filebuf.hpp",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\__msvc_filebuf.hpp",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\__msvc_filebuf.hpp",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\__msvc_filebuf.hpp",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.44.35207\\include\\__msvc_filebuf.hpp",
+              "ViewState": "AgIAABIBAAAAAAAAAAAuwB0BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-26T17:42:16.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "model.cpp",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\model.cpp",
               "RelativeDocumentMoniker": "model.cpp",
               "ToolTip": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\model.cpp",
               "RelativeToolTip": "model.cpp",
-              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBMAAAAuAAAAAAAAAA==",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwBMAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-26T17:40:50.455Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-26T17:40:50.455Z"
             },
             {
               "$type": "Document",
@@ -48,13 +96,14 @@
               "RelativeDocumentMoniker": "..\\..\\..\\Downloads\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\main.cpp",
               "ToolTip": "C:\\Users\\User\\Downloads\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\main.cpp",
               "RelativeToolTip": "..\\..\\..\\Downloads\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\tinyrenderer-f6fecb7ad493264ecd15e230411bfb1cca539a12\\main.cpp",
-              "ViewState": "AgIAAB0AAAAAAAAAAAAQwD4AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-25T18:39:24.682Z"
+              "WhenOpened": "2026-11-25T18:39:24.682Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "main.cpp",
               "DocumentMoniker": "C:\\Users\\User\\Documents\\CG_Homework_sem3_3\\Project1\\main.cpp",
               "RelativeDocumentMoniker": "main.cpp",
@@ -62,8 +111,7 @@
               "RelativeToolTip": "main.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAACAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-24T14:14:02.669Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-24T14:14:02.669Z"
             }
           ]
         }

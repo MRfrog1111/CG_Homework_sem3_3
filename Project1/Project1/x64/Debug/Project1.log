@@ -1,20 +1,400 @@
-﻿  model.cpp
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,64): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(84,28): warning C4244:         ]
-  Project1.vcxproj -> C:\Users\User\Documents\CG_Homework_sem3_3\Project1\x64\Debug\Project1.exe
+﻿  geometry.cpp
+  tgaimage.cpp
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,32): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,32):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(8,27):
+          при компиляции шаблона класса "Vec2"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,39): error C2988: неопознанное объявление или определение шаблона
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,39): error C2143: синтаксическая ошибка: отсутствие ";" перед "&"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,32): error C2433: ostream: "friend" не разрешается для объявлений данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,32): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,1): error C2238: непредвиденные лексемы перед ";"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,39): error C2059: синтаксическая ошибка: &
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,57): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(19,80): error C2238: непредвиденные лексемы перед ";"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,32): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,32):
+      контекст создания экземпляра шаблона (сначала самый старый)
+          C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(22,27):
+          при компиляции шаблона класса "Vec3"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,39): error C2988: неопознанное объявление или определение шаблона
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,39): error C2143: синтаксическая ошибка: отсутствие ";" перед "&"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,32): error C2433: ostream: "friend" не разрешается для объявлений данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,32): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,1): error C2238: непредвиденные лексемы перед ";"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,39): error C2059: синтаксическая ошибка: &
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,57): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(37,80): error C2238: непредвиденные лексемы перед ";"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,25): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,32): error C2988: неопознанное объявление или определение шаблона
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,32): error C2143: синтаксическая ошибка: отсутствие ";" перед "&"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,50): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,34): error C2473: operator <<: выглядит как определение функции, но без списка параметров.
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,34): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,59): error C2065: s: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,67): error C2065: t: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,62): error C2923: Vec2: "t" не является допустимым аргументом типа шаблон для параметра "t"
+  (компиляция исходного файла "geometry.cpp")
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,67):
+       см. объявление "t"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,62): error C2955: "Vec2": для использования класс шаблон требуется список аргументов шаблон
+  (компиляция исходного файла "geometry.cpp")
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(8,27):
+       см. объявление "Vec2"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,71): error C2065: v: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,74): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,74): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,25): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,32): error C2988: неопознанное объявление или определение шаблона
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,32): error C2143: синтаксическая ошибка: отсутствие ";" перед "&"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,50): error C2039: "ostream": не является членом "std".
+  (компиляция исходного файла "geometry.cpp")
+      C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Tools\MSVC\14.44.35207\include\cmath(915,1):
+       см. объявление "std"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,34): error C2473: operator <<: выглядит как определение функции, но без списка параметров.
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,34): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,34): error C2374: <<: переопределение; множественная инициализация
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,34): error C2086: int &<<: переопределение
+  (компиляция исходного файла "geometry.cpp")
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(45,34):
+       см. объявление "<<"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,59): error C2065: s: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,67): error C2065: t: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,62): error C2923: Vec3: "t" не является допустимым аргументом типа шаблон для параметра "t"
+  (компиляция исходного файла "geometry.cpp")
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,67):
+       см. объявление "t"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,62): error C2955: "Vec3": для использования класс шаблон требуется список аргументов шаблон
+  (компиляция исходного файла "geometry.cpp")
+      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(22,27):
+       см. объявление "Vec3"
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,71): error C2065: v: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,74): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(50,74): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_stdio_config.h(92,17): error C2065: _OptionsStorage: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_stdio_config.h(102,17): error C2065: _OptionsStorage: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(31,7): error C2143: синтаксическая ошибка: отсутствие ";" перед "идентификатор"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(28,20): warning C4091: typedef : пропускается слева от "_iobuf", когда ни одна переменная не объявлена
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(34,18): error C2988: неопознанное объявление или определение шаблона
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(34,18): error C2143: синтаксическая ошибка: отсутствие ";" перед "*"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(51,29): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(51,29): error C2491: fgetwc: определение dllimport данные не разрешено
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(52,17): error C2065: FILE: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(52,23): error C2065: _Stream: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(61,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(69,29): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(69,29): error C2491: getwc: определение dllimport данные не разрешено
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(70,17): error C2065: FILE: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(70,23): error C2065: _Stream: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(82,38): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(88,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(107,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(123,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(127,19): error C2143: синтаксическая ошибка: отсутствие ";" перед "*"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(127,14): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(127,29): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(133,18): error C2143: синтаксическая ошибка: отсутствие ";" перед "*"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(133,14): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(133,28): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(139,30): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(139,30): error C2491: _wfopen_s: определение dllimport данные не разрешено
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(140,50): error C2065: _Stream: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(141,35): error C2062: тип "const wchar_t" не требуется
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(147,18): error C2143: синтаксическая ошибка: отсутствие ";" перед "*"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(147,14): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(150,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(147,28): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(154,30): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(154,30): error C2491: _wfreopen_s: определение dllimport данные не разрешено
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(155,50): error C2065: _Stream: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(156,35): error C2062: тип "const wchar_t" не требуется
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(162,18): error C2143: синтаксическая ошибка: отсутствие ";" перед "*"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(162,14): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(162,28): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(175,22): error C2143: синтаксическая ошибка: отсутствие ";" перед "*"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(175,18): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(175,32): error C4430: отсутствует спецификатор типа - предполагается int. Примечание. C++ не поддерживает int по умолчанию
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(224,29): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(224,29): error C2491: _fgetwc_nolock: определение dllimport данные не разрешено
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(225,23): error C2065: _Stream: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(231,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(235,29): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(235,29): error C2491: _getwc_nolock: определение dllimport данные не разрешено
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(236,23): error C2065: _Stream: необъявленный идентификатор
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(242,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(248,17): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(274,49): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(283,49): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(292,49): error C2061: синтаксическая ошибка: идентификатор "FILE"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(299,37): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(299,37): error C7525: Встроенные (inline) переменные требуют как минимум "/std:c++17".
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(300,64): error C2059: синтаксическая ошибка: const
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(308,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(308,5): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(314,37): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(314,37): error C7525: Встроенные (inline) переменные требуют как минимум "/std:c++17".
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(315,54): error C2059: синтаксическая ошибка: const
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(322,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(322,5): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(328,37): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(328,37): error C7525: Встроенные (inline) переменные требуют как минимум "/std:c++17".
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(329,64): error C2059: синтаксическая ошибка: const
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(337,5): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(337,5): error C2447: {: отсутствует заголовок функции (возможно, используется формальный список старого типа)
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(345,41): warning C4229: устаревший элемент: пропуск модификаторов для данных
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(345,41): error C7525: Встроенные (inline) переменные требуют как минимум "/std:c++17".
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(346,58): error C2059: синтаксическая ошибка: const
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(353,9): error C2143: синтаксическая ошибка: отсутствие ";" перед "{"
+  (компиляция исходного файла "geometry.cpp")
+  
+C:\Program Files (x86)\Windows Kits\10\Include\10.0.26100.0\ucrt\corecrt_wstdio.h(353,9): error C1003: число ошибок превышает 100; остановка компиляции
+  (компиляция исходного файла "geometry.cpp")
+  
+  Создание кода...
