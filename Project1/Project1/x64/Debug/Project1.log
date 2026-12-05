@@ -1,91 +1,35 @@
-﻿  geometry.cpp
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244: инициализация: преобразование "const t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,42): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244: инициализация: преобразование "const t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,50): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244: инициализация: преобразование "const t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.cpp(15,58): warning C4244:         ]
-  main.cpp
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(53,17): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(62,36): warning C4244: аргумент: преобразование "float" в "unsigned char", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(61,57): warning C4244: аргумент: преобразование "float" в "unsigned char", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(61,36): warning C4244: аргумент: преобразование "float" в "unsigned char", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(90,38): warning C4244: аргумент: преобразование "double" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(90,38): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(90,38): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(90,38): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(90,38): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,64): warning C4244: аргумент: преобразование "double" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,64): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,64): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,64): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,64): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,38): warning C4244: аргумент: преобразование "double" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,38): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,38): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,38): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(89,38): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,62): warning C4244: аргумент: преобразование "float" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,62): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,62): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,62): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,62): warning C4244:         ]
-  (компиляция исходного файла "main.cpp")
-      C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,62):
-      контекст создания экземпляра шаблона (сначала самый старый)
-          C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(17,6):
-          выполняется компиляция ссылки на экземпляр класс шаблон функции "Vec2<int>"
-          C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,11):
-          во время компиляции функции-члена класс шаблон "Vec2<int> Vec2<int>::operator *(float) const"
-              C:\Users\User\Documents\CG_Homework_sem3_3\Project1\main.cpp(45,21):
-              см. первую ссылку на "Vec2<int>::operator *" в "triangle"
+﻿  our_gl.cpp
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\tgaimage.h(58,54): warning C4244: =: преобразование "float" в "unsigned char", возможна потеря данных
+  (компиляция исходного файла "our_gl.cpp")
   
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,55): warning C4244: аргумент: преобразование "float" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,55): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,55): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,55): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\geometry.h(29,55): warning C4244:         ]
-  (компиляция исходного файла "main.cpp")
-  
-  model.cpp
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(83,27): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244: аргумент: преобразование "t" в "t", возможна потеря данных
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:         with
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:             t=float
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:         ]
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:         and
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:         [
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:             t=int
-C:\Users\User\Documents\CG_Homework_sem3_3\Project1\model.cpp(82,27): warning C4244:         ]
-  Создание кода...
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,57): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,57): warning C4244:         with
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,57): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,57): warning C4244:             T=float
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,57): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,33): warning C4244: аргумент: преобразование "int" в "T", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,33): warning C4244:         with
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,33): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,33): warning C4244:             T=float
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(60,33): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:         with
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:             T=float
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:         and
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:             T=int
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(71,21): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244: =: преобразование "T" в "T", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:         with
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:             T=float
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:         and
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:         [
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:             T=int
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(72,25): warning C4244:         ]
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(76,28): warning C4244: инициализация: преобразование "float" в "int", возможна потеря данных
+C:\Users\User\Documents\CG_Homework_sem3_3\Project1\our_gl.cpp(80,54): warning C4244: =: преобразование "int" в "float", возможна потеря данных
   Project1.vcxproj -> C:\Users\User\Documents\CG_Homework_sem3_3\Project1\x64\Debug\Project1.exe
